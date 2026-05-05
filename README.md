@@ -32,6 +32,17 @@ npm run dev
 npm run build
 ```
 
+## Deploy to Vercel
+
+Vercel deploys static site from `dist/`.
+
+1. `git add dist/`
+2. `git commit -m "Add dist/ for Vercel"`
+3. `git push`
+
+Live site at Vercel URL.
+
 ## Author
 
 **Abhishek Kumar** - Full-stack Software Engineer
+
