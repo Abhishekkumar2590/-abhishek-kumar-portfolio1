@@ -1,60 +1,24 @@
-# portflio-websites
+# cse-abhishek-
 
-Professional portfolio website showcasing my projects, skills, and experience as a full-stack software engineer.
+Personal portfolio website for Abhishek Kumar, styled from a Figma-inspired software engineer portfolio layout.
 
-## Features
+## What is inside
 
-- Responsive design with modern UI
-- Project showcase
-- Skills and experience
-- Contact information
-- Built with React, Tailwind CSS, and Vite
+- Static portfolio deployed from `dist/`
+- Responsive hero, skills, projects, and contact sections
+- Resume download and project links
+- Vercel static deployment configuration
 
-## Technologies
+## Deploy on Vercel
 
-- React
-- Vite
-- Tailwind CSS
-- Radix UI Components
+This repository is configured with `vercel.json` to serve `dist/index.html`.
 
-## Getting Started
-
-To run this project locally:
+From the repository root:
 
 ```bash
-npm install
-npm run dev
+npx vercel --prod
 ```
-
-## Build
-
-```bash
-npm run build
-```
-
-## Deploy to Vercel
-
-This repository is configured to deploy the static site from the `dist/` folder.
-
-1. Make sure `dist/` contains the built website files.
-2. Install the Vercel CLI if needed:
-   ```bash
-   npm install -g vercel
-   ```
-3. Log in to Vercel:
-   ```bash
-   vercel login
-   ```
-4. From the repository root, deploy to production:
-   ```bash
-   cd "c:\Users\HP\OneDrive\Documents\brand-shaper-tool\devfolio-showcase"
-   npx vercel --prod
-   ```
-5. If prompted, link to an existing Vercel project or create a new one.
-
-After deployment, Vercel will serve the files from `dist/`.
 
 ## Author
 
-**Abhishek Kumar** - Full-stack Software Engineer
-
+Abhishek Kumar - Software Engineer

@@ -1,1 +1,726 @@
-<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="UTF-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <title>Abhishek Kumar — Software Engineer Portfolio</title>\n    <meta name="description" content="Portfolio of Abhishek Kumar, a full-stack software engineer specializing in React, Django and modern web applications." />\n    <meta name="author" content="Abhishek Kumar" />\n    <link rel="preconnect" href="https://fonts.googleapis.com" />\n    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet" />\n    <script src="https://cdn.tailwindcss.com"></script>\n    <script>\n      tailwind.config = {\n        theme: {\n          extend: {\n            fontFamily: {\n              'grotesk': ['"Space Grotesk"', 'sans-serif'],\n              'inter': ['Inter', 'sans-serif'],\n            }\n          }\n        }\n      }\n    </script>\n    <meta property="og:title" content="Abhishek Kumar — Software Engineer" />\n    <meta property="og:description" content="Full-stack software engineer portfolio." />\n    <meta property="og:type" content="website" />\n    <meta name="twitter:card" content="summary_large_image" />\n  </head>\n  <body class="bg-gray-900 text-white font-inter">\n    <!-- Hero -->\n    <section class="min-h-screen flex items-center justify-center px-4 py-20">\n      <div class="text-center max-w-4xl mx-auto">\n        <h1 class="text-5xl md:text-7xl font-grotesk font-bold mb-6 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">\n          Abhishek Kumar\n        </h1>\n        <p class="text-xl md:text-2xl mb-8 font-inter opacity-90">\n          Full-Stack Software Engineer\n        </p>\n        <p class="text-lg mb-12 opacity-75 max-w-2xl mx-auto">\n          Building modern web applications with React, Django, Vite, and Tailwind CSS. Passionate about clean code and user experience.\n        </p>\n        <a href="#contact" class="inline-block bg-blue-600 hover:bg-blue-700 text-lg font-semibold py-4 px-8 rounded-full transition-all duration-300">\n          Get In Touch\n        </a>\n      </div>\n    </section>\n\n    <!-- Skills -->\n    <section id="skills" class="py-24 px-4">\n      <div class="max-w-6xl mx-auto">\n        <h2 class="text-4xl font-grotesk font-bold text-center mb-16">Tech Stack</h2>\n        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">\n          <div class="text-center">\n            <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl">⚛️</div>\n            <p class="font-semibold">React</p>\n          </div>\n          <div class="text-center">\n            <div class="w-16 h-16 bg-green-600 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl">🐍</div>\n            <p class="font-semibold">Django</p>\n          </div>\n          <div class="text-center">\n            <div class="w-16 h-16 bg-orange-500 rounded-2xl flex items-center justify-center mx-auto mb-4 text-xl">V</div>\n            <p class="font-semibold">Vite</p>\n          </div>\n          <div class="text-center">\n            <div class="w-16 h-16 bg-indigo-500 rounded-2xl flex items-center justify-center mx-auto mb-4 text-xl">T</div>\n            <p class="font-semibold">Tailwind</p>\n          </div>\n          <div class="text-center">\n            <div class="w-16 h-16 bg-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-4"><svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 0111.08 3.114 5.973 5.973 0 01-2.947 3.103l-1.563.308a1.767 1.767 0 01-.272-.267L9.877 12.3a3.013 3.013 0 01-1.709-2.727 2.972 2.972 0 01.881-2.13l.91-.683a1.767 1.767 0 01.371-.255l1.013.325a5.973 5.973 0 013.102 2.947c.69 1.178-.272 2.696-1.491 2.946l-1.9 .374a6.112 6.112 0 01-1.018.033l-1.199-1.033z" clip-rule="evenodd"/></svg></div>\n            <p class="font-semibold">Radix UI</p>\n          </div>\n          <div class="text-center">\n            <div class="w-16 h-16 bg-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-4 text-lg">🐘</div>\n            <p class="font-semibold">PostgreSQL</p>\n          </div>\n        </div>\n      </div>\n    </section>\n\n    <!-- Projects -->\n    <section id="projects" class="py-24 px-4 bg-gray-800">\n      <div class="max-w-6xl mx-auto">\n        <h2 class="text-4xl font-grotesk font-bold text-center mb-16">Featured Projects</h2>\n        <div class="grid md:grid-cols-2 gap-8">\n          <div class="group">\n            <div class="bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-white/20 transition-all duration-300 group-hover:-translate-y-2">\n              <img src="assets/project-hospital-BvLyaabl.jpg" alt="Hospital Management" class="w-full rounded-2xl mb-6 object-cover h-48">\n              <h3 class="text-2xl font-grotesk font-bold mb-4">Hospital Management System</h3>\n              <p class="opacity-80 mb-6">Full-stack hospital management with React frontend and Django backend. Patient records, appointments, admin dashboard.</p>\n              <div class="flex gap-2 flex-wrap">\n                <span class="px-3 py-1 bg-blue-600/30 rounded-full text-sm">React</span>\n                <span class="px-3 py-1 bg-green-600/30 rounded-full text-sm">Django</span>\n                <span class="px-3 py-1 bg-indigo-500/30 rounded-full text-sm">Tailwind</span>\n              </div>\n            </div>\n          </div>\n          <div class="group">\n            <div class="bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-sm rounded-3xl p-8 border border-white/10 hover:border-white/20 transition-all duration-300 group-hover:-translate-y-2">\n              <img src="assets/project-education-nnAU-xm2.jpg" alt="Education Platform" class="w-full rounded-2xl mb-6 object-cover h-48">\n              <h3 class="text-2xl font-grotesk font-bold mb-4">Education Platform</h3>\n              <p class="opacity-80 mb-6">Interactive learning platform with course management, progress tracking, and certification system.</p>\n              <div class="flex gap-2 flex-wrap">\n                <span class="px-3 py-1 bg-blue-600/30 rounded-full text-sm">React</span>\n                <span class="px-3 py-1 bg-green-600/30 rounded-full text-sm">Django</span>\n                <span class="px-3 py-1 bg-indigo-500/30 rounded-full text-sm">Tailwind</span>\n              </div>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>\n\n    <!-- Contact -->\n    <section id="contact" class="py-24 px-4">\n      <div class="max-w-2xl mx-auto text-center">\n        <h2 class="text-4xl font-grotesk font-bold mb-8">Let&#39;s Work Together</h2>\n        <p class="text-xl opacity-80 mb-12">Ready to bring your ideas to life? Let&#39;s chat.</p>\n        <div class="flex flex-col sm:flex-row gap-4 justify-center">\n          <a href="mailto:abhishekkumar@example.com" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-full font-semibold transition-colors">\n            📧 Email\n          </a>\n          <a href="tel:+1234567890" class="inline-flex items-center gap-2 bg-gray-700 hover:bg-gray-600 px-8 py-4 rounded-full font-semibold transition-colors">\n            📱 Phone\n          </a>\n        </div>\n        <p class="mt-12 opacity-50 text-sm">\n          <a href="abhishek-kumar-resume.pdf" class="underline hover:no-underline">Download Resume</a> | Built with ❤️ using modern web tech\n        </p>\n      </div>\n    </section>\n  </body>\n</html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhishek Kumar - Software Engineer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Abhishek Kumar, a product-oriented software engineer building polished full-stack web applications."
+    />
+    <meta name="author" content="Abhishek Kumar" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #eef7ff;
+        --muted: #9fb1c2;
+        --soft: #d5e7f8;
+        --line: rgba(160, 202, 236, 0.18);
+        --panel: rgba(8, 17, 31, 0.78);
+        --panel-strong: #0b1728;
+        --blue: #2498ff;
+        --cyan: #71d5ff;
+        --green: #67e8a5;
+        --orange: #f7ad55;
+        --page: #06101f;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+          radial-gradient(circle at 70% 15%, rgba(36, 152, 255, 0.26), transparent 28rem),
+          linear-gradient(135deg, #040812 0%, #071629 44%, #06101f 100%);
+        background-size: 72px 72px, 72px 72px, auto, auto;
+        color: var(--ink);
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.55;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      .shell {
+        width: min(1180px, calc(100% - 40px));
+        margin: 0 auto;
+      }
+
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        border-bottom: 1px solid var(--line);
+        background: rgba(4, 8, 18, 0.72);
+        backdrop-filter: blur(18px);
+      }
+
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 76px;
+      }
+
+      .brand {
+        font-family: "Space Grotesk", Inter, sans-serif;
+        font-size: 1.05rem;
+        font-weight: 700;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 1.35rem;
+        color: var(--muted);
+        font-size: 0.92rem;
+        font-weight: 600;
+      }
+
+      .nav-links a:hover {
+        color: var(--ink);
+      }
+
+      .hero {
+        min-height: calc(100vh - 76px);
+        display: grid;
+        align-items: center;
+        padding: 52px 0 64px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+        gap: 56px;
+        align-items: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 28px;
+        color: var(--muted);
+        font-family: "Space Grotesk", Inter, sans-serif;
+        font-size: clamp(0.8rem, 1vw, 0.95rem);
+        font-weight: 700;
+        letter-spacing: 0.32em;
+        text-transform: uppercase;
+      }
+
+      .hero h1 {
+        margin: 0;
+        font-family: "Space Grotesk", Inter, sans-serif;
+        font-size: clamp(3.5rem, 7.9vw, 7.6rem);
+        font-weight: 700;
+        line-height: 0.95;
+      }
+
+      .hero h1 span {
+        display: block;
+      }
+
+      .accent {
+        color: var(--blue);
+      }
+
+      .lead {
+        margin: 34px 0 14px;
+        color: var(--soft);
+        font-size: clamp(1.15rem, 2vw, 1.55rem);
+        font-weight: 700;
+      }
+
+      .copy {
+        max-width: 680px;
+        margin: 0;
+        color: var(--muted);
+        font-size: 1.02rem;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+        margin-top: 38px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 54px;
+        border: 1px solid transparent;
+        border-radius: 8px;
+        padding: 0 22px;
+        font-weight: 800;
+        transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+      }
+
+      .button-primary {
+        background: var(--blue);
+        color: #03101f;
+        box-shadow: 0 20px 40px rgba(36, 152, 255, 0.26);
+      }
+
+      .button-secondary {
+        border-color: var(--line);
+        color: var(--soft);
+        background: rgba(255, 255, 255, 0.035);
+      }
+
+      .socials {
+        display: flex;
+        gap: 10px;
+      }
+
+      .icon-link {
+        display: grid;
+        width: 54px;
+        height: 54px;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        color: var(--muted);
+        background: rgba(255, 255, 255, 0.035);
+      }
+
+      .icon-link:hover {
+        color: var(--ink);
+        border-color: rgba(113, 213, 255, 0.52);
+      }
+
+      .visual {
+        position: relative;
+        display: grid;
+        min-height: 550px;
+        place-items: center;
+      }
+
+      .portrait-frame {
+        position: relative;
+        width: min(420px, 100%);
+        overflow: hidden;
+        border: 1px solid rgba(113, 213, 255, 0.28);
+        border-radius: 8px;
+        background: linear-gradient(160deg, rgba(36, 152, 255, 0.28), rgba(103, 232, 165, 0.08));
+        box-shadow: 0 28px 70px rgba(0, 0, 0, 0.34);
+      }
+
+      .portrait-frame img {
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        filter: saturate(0.92) contrast(1.06);
+      }
+
+      .stat-card {
+        position: absolute;
+        display: grid;
+        gap: 4px;
+        width: 190px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 18px;
+        background: rgba(7, 19, 35, 0.9);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+        backdrop-filter: blur(16px);
+      }
+
+      .stat-card strong {
+        font-family: "Space Grotesk", Inter, sans-serif;
+        color: var(--ink);
+        font-size: 2rem;
+        line-height: 1;
+      }
+
+      .stat-card span {
+        color: var(--muted);
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .stat-one {
+        top: 48px;
+        right: 0;
+      }
+
+      .stat-two {
+        bottom: 62px;
+        left: 0;
+      }
+
+      .code-card {
+        position: absolute;
+        right: 22px;
+        bottom: 8px;
+        width: 260px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 16px;
+        background: rgba(3, 8, 18, 0.9);
+        color: var(--muted);
+        font-family: "Space Grotesk", Inter, sans-serif;
+        font-size: 0.82rem;
+      }
+
+      .code-card b {
+        color: var(--green);
+      }
+
+      section {
+        padding: 96px 0;
+      }
+
+      .section-head {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 34px;
+      }
+
+      .section-head h2 {
+        margin: 0;
+        font-family: "Space Grotesk", Inter, sans-serif;
+        font-size: clamp(2.2rem, 4.5vw, 4.8rem);
+        line-height: 0.98;
+      }
+
+      .section-head p {
+        max-width: 470px;
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .panel-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      .panel,
+      .project-card,
+      .contact-panel {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--panel);
+        box-shadow: 0 24px 55px rgba(0, 0, 0, 0.18);
+      }
+
+      .panel {
+        min-height: 210px;
+        padding: 24px;
+      }
+
+      .panel h3,
+      .project-card h3 {
+        margin: 0 0 14px;
+        font-family: "Space Grotesk", Inter, sans-serif;
+        font-size: 1.35rem;
+      }
+
+      .panel p,
+      .project-card p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 22px;
+      }
+
+      .tag {
+        border: 1px solid rgba(159, 177, 194, 0.22);
+        border-radius: 999px;
+        padding: 6px 10px;
+        color: var(--soft);
+        font-size: 0.78rem;
+        font-weight: 700;
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      .project-card {
+        overflow: hidden;
+      }
+
+      .project-card img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
+
+      .project-body {
+        padding: 24px;
+      }
+
+      .project-meta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 12px;
+      }
+
+      .project-meta span {
+        color: var(--cyan);
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      .project-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 24px;
+      }
+
+      .project-links a {
+        color: var(--cyan);
+        font-weight: 800;
+      }
+
+      .contact-panel {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 26px;
+        align-items: center;
+        padding: clamp(28px, 5vw, 54px);
+      }
+
+      .contact-panel h2 {
+        margin: 0 0 12px;
+        font-family: "Space Grotesk", Inter, sans-serif;
+        font-size: clamp(2.2rem, 5vw, 5rem);
+        line-height: 0.96;
+      }
+
+      .contact-panel p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .contact-actions {
+        display: grid;
+        gap: 12px;
+        min-width: 260px;
+      }
+
+      .footer {
+        border-top: 1px solid var(--line);
+        padding: 28px 0 38px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 960px) {
+        .hero-grid,
+        .contact-panel {
+          grid-template-columns: 1fr;
+        }
+
+        .visual {
+          min-height: 500px;
+        }
+
+        .panel-grid,
+        .projects {
+          grid-template-columns: 1fr;
+        }
+
+        .section-head {
+          display: block;
+        }
+
+        .section-head p {
+          margin-top: 16px;
+        }
+      }
+
+      @media (max-width: 680px) {
+        .shell {
+          width: min(100% - 28px, 1180px);
+        }
+
+        .nav-inner {
+          min-height: 66px;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .hero {
+          padding-top: 36px;
+        }
+
+        .hero h1 {
+          font-size: clamp(3rem, 16vw, 5rem);
+        }
+
+        .actions,
+        .socials {
+          width: 100%;
+        }
+
+        .button {
+          width: 100%;
+        }
+
+        .socials {
+          justify-content: center;
+        }
+
+        .visual {
+          min-height: 430px;
+        }
+
+        .stat-card,
+        .code-card {
+          position: static;
+          width: 100%;
+          margin-top: 12px;
+        }
+
+        .portrait-frame {
+          width: 100%;
+        }
+
+        section {
+          padding: 70px 0;
+        }
+
+        .contact-actions {
+          min-width: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="shell nav-inner">
+        <a class="brand" href="#home">Abhishek Kumar</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Stack</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="shell hero-grid">
+          <div>
+            <p class="eyebrow">Hi, my name is</p>
+            <h1>
+              <span class="accent">Abhishek Kumar</span>
+              <span>I am a Software</span>
+              <span>Engineer</span>
+            </h1>
+            <p class="lead">Product-minded builder turning ideas into shipped web experiences.</p>
+            <p class="copy">
+              I build full-stack products with React, Django, REST APIs and clean interfaces, balancing
+              engineering quality with the business focus needed to launch useful software.
+            </p>
+            <div class="actions">
+              <a class="button button-primary" href="#projects">
+                <span>Let's Get Started</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a class="button button-secondary" href="abhishek-kumar-resume.pdf" download>Download Resume</a>
+              <div class="socials" aria-label="Social links">
+                <a class="icon-link" href="https://github.com/Abhishekkumar2590" target="_blank" rel="noreferrer" aria-label="GitHub">
+                  <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M15 22v-4a5 5 0 0 0-1.3-3.7c4.2-.5 6.8-2.1 6.8-6.9 0-1.5-.5-2.8-1.4-3.9.1-.4.6-2-.2-3.9 0 0-1.2-.4-3.9 1.5a13.3 13.3 0 0 0-7 0C6.3-.7 5.1-.3 5.1-.3c-.8 1.9-.3 3.5-.2 3.9A5.5 5.5 0 0 0 3.5 7.4c0 4.8 2.6 6.4 6.8 6.9A4.4 4.4 0 0 0 9 17.7V22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <a class="icon-link" href="https://www.linkedin.com/in/abhishek-kumar-490479254/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                  <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V9h4v2a6 6 0 0 1 2-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M2 9h4v12H2zM4 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <a class="icon-link" href="mailto:abhishek993526@gmail.com" aria-label="Email">
+                  <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" />
+                    <path d="m22 7-10 7L2 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="visual" aria-label="Portfolio visual summary">
+            <div class="portrait-frame">
+              <img src="assets/profile-CEnOgLMw.jpg" alt="Portrait of Abhishek Kumar" />
+            </div>
+            <div class="stat-card stat-one">
+              <strong>500+</strong>
+              <span>DSA problems solved</span>
+            </div>
+            <div class="stat-card stat-two">
+              <strong>2</strong>
+              <span>Full-stack products shipped</span>
+            </div>
+            <div class="code-card">
+              <b>const</b> role = "Software Engineer";<br />
+              <b>ship</b>("React", "Django", "APIs");
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="shell section-head">
+          <h2>Business Mindset.<br />Engineering Depth.</h2>
+          <p>
+            A B.Tech Computer Science student at IERT Prayagraj who enjoys designing APIs,
+            shaping interfaces and building products that feel useful from the first click.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="shell">
+          <div class="section-head">
+            <h2>Skills & Stack</h2>
+            <p>Focused tools for practical product work across frontend, backend and data.</p>
+          </div>
+          <div class="panel-grid">
+            <article class="panel">
+              <h3>Frontend</h3>
+              <p>Responsive interfaces with a strong eye for layout, accessibility and smooth user flows.</p>
+              <div class="tags">
+                <span class="tag">React.js</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+              </div>
+            </article>
+            <article class="panel">
+              <h3>Backend</h3>
+              <p>REST APIs, authentication, admin flows and database-backed product foundations.</p>
+              <div class="tags">
+                <span class="tag">Django</span>
+                <span class="tag">Django REST</span>
+                <span class="tag">JWT Auth</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </article>
+            <article class="panel">
+              <h3>Product Engineering</h3>
+              <p>Turning requirements into usable releases with clean implementation and iteration in mind.</p>
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Python</span>
+                <span class="tag">GitHub</span>
+                <span class="tag">DSA</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="shell">
+          <div class="section-head">
+            <h2>Recent Projects</h2>
+            <p>Selected work with real product surfaces, live deployments and source code.</p>
+          </div>
+          <div class="projects">
+            <article class="project-card">
+              <img src="assets/project-hospital-BvLyaabl.jpg" alt="Hospital Management System preview" />
+              <div class="project-body">
+                <div class="project-meta">
+                  <h3>Hospital Management System</h3>
+                  <span>May 2025</span>
+                </div>
+                <p>
+                  Patient registration, appointments, doctor management and billing with Django APIs,
+                  React views, MySQL storage and JWT-based access.
+                </p>
+                <div class="project-links">
+                  <a href="https://abhishek993526.pythonanywhere.com/" target="_blank" rel="noreferrer">Live Demo</a>
+                  <a href="https://github.com/kumyyy2567/hospital-management-system" target="_blank" rel="noreferrer">Source Code</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <img src="assets/project-education-nnAU-xm2.jpg" alt="Education platform preview" />
+              <div class="project-body">
+                <div class="project-meta">
+                  <h3>Education Apps Interface</h3>
+                  <span>2025</span>
+                </div>
+                <p>
+                  A responsive learning platform interface using React, API-driven content and optimized
+                  state handling for course-style browsing.
+                </p>
+                <div class="project-links">
+                  <a href="https://educations-apps1.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+                  <a href="https://github.com/kumyyy2567/educations-apps1" target="_blank" rel="noreferrer">Source Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="shell contact-panel">
+          <div>
+            <p class="eyebrow">Contact me</p>
+            <h2>Let's build something great</h2>
+            <p>Available for freelance projects, internships and full-time software engineering roles.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:abhishek993526@gmail.com">abhishek993526@gmail.com</a>
+            <a class="button button-secondary" href="tel:8924062059">8924062059</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell">&copy; 2026 Abhishek Kumar. Built with focused product energy and clean web craft.</div>
+    </footer>
+  </body>
+</html>
