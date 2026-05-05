@@ -34,13 +34,25 @@ npm run build
 
 ## Deploy to Vercel
 
-Vercel deploys static site from `dist/`.
+This repository is configured to deploy the static site from the `dist/` folder.
 
-1. `git add dist/`
-2. `git commit -m "Add dist/ for Vercel"`
-3. `git push`
+1. Make sure `dist/` contains the built website files.
+2. Install the Vercel CLI if needed:
+   ```bash
+   npm install -g vercel
+   ```
+3. Log in to Vercel:
+   ```bash
+   vercel login
+   ```
+4. From the repository root, deploy to production:
+   ```bash
+   cd "c:\Users\HP\OneDrive\Documents\brand-shaper-tool\devfolio-showcase"
+   npx vercel --prod
+   ```
+5. If prompted, link to an existing Vercel project or create a new one.
 
-Live site at Vercel URL.
+After deployment, Vercel will serve the files from `dist/`.
 
 ## Author
 
