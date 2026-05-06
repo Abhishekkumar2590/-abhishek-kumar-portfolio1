@@ -1,4 +1,4 @@
-# cse-abhishek-
+# -abhishek-kumar-portfolio1
 
 Personal portfolio website for Abhishek Kumar, styled from a Figma-inspired software engineer portfolio layout.
 
